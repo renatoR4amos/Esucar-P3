@@ -49,8 +49,8 @@ data class MensajeRemoto(
 )
 
 object SupabaseClient {
-    private const val BASE_URL = "https://ayvajyajjwrptjrqhxmj.supabase.co"
-    private const val API_KEY = "sb_publishable_YHHIfCNSof9keYT0IzfOfg_j6tGrbPB"
+    private const val BASE_URL = "https://efmjequfddeheusbjgox.supabase.co"
+    private const val API_KEY = "sb_publishable_MUogmazhizZRyPw9c-KcxA_R3AS1npz"
     private const val USER_COLS = "id,nombre,correo,rol,semestre_actual,ramos_pendientes"
 
     fun hashClave(clave: String): String =
